@@ -1,0 +1,6 @@
+{
+  "name": "Water Factory System",
+  "description": "ระบบบริหารจัดการโรงน้ำดื่มอย่างเป็นระบบ บันทึกรายรับ รายจ่าย สต็อกสินค้า บัญชีลูกหนี้ และรายงานสรุป",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
